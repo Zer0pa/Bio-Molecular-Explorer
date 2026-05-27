@@ -52,7 +52,7 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<div><b>03 · VALUE</b></div>
+<div><b>03 · VALUE OF MARKET</b></div>
       <div>L1<span>&ndash;L6</span> <span>BME</span></div>
       <div>A six-stage CPU research stack &middot; <b>chemistry through router/reasoner, bounded to research context, not a clinical system.</b></div>
 </td>

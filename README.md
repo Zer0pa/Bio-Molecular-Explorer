@@ -1,25 +1,33 @@
-# Zer0pa Bio-Molecular Explorer
+# Bio-Molecular-Explorer
 
-> Live window into the Zer0pa lab. Bio-Molecular Explorer is a research-only evidence pipeline, not a medical product or safety certification.
+> Product-page mirror for `/life-sciences/Health/`.
+> Live public repo: [Zer0pa/Bio-Molecular-Explorer](https://github.com/Zer0pa/Bio-Molecular-Explorer).
+> GitHub Markdown cannot reproduce the website typography, CSS, JavaScript, scroll behavior, or live bento layout; this README translates the product page into GitHub-safe Markdown evidence blocks.
 
-## What This Is
+## Product Page Mirror
 
-Research use only. Not for diagnosis, treatment, cure claims, prescribing, clinical deployment, regulatory compliance, or drug-safety certification. Every artifact you produce carries this boundary verbatim.
+**Product-page title:** Bio-Molecular Explorer · Research-only cardiac/CiPA lane · Zer0pa
 
-Zer0pa Bio-Molecular Explorer turns molecular research inputs into auditable, falsifier-governed biological evidence packets. The first authority wedge is cardiac: dofetilide, verapamil, ranolazine, and held-out comparators through KCNH2, SCN5A, KCNQ1, and CACNA1C under multi-current CiPA framing. FDA E14/S7B are regulatory-science anchors only; this repo does not claim regulatory compliance.
+**Product-page description:** Bio-Molecular Explorer · research-only CPU cardiac/CiPA lane · L1-L6 chemistry, binding, cardiac, and CiPA route · 9/9 cardiac seed compounds in stub state · 768 CPU tests pass · H100/L6 validation pending · PyPI zer0pa-biomolecular-explorer v0.1.0
 
-The repo currently exposes a CPU-first scaffold with contracts, audit trails, KG records, falsifier state, Runpod-sim adapters, Pathway 1 R&D front-end stubs, and an H100 completion plan. The live top gate is not a green test count. The top gate is an L6-governed authority path where scientific evidence, audit state, KG state, falsifier ledger state, and packet export all agree.
+### Hero Translation
 
-## Pipeline Mechanics
+> 00 · BME · INSILICO BIO-MOLECULAR LANELIVE LANE · 144000Z Computational cardiac and molecular research lane. Bio-Molecular-Explorer · PyPI zer0pa-biomolecular-explorer v0.1.0 · github.com/Zer0pa/Bio-Molecular-Explorer A CPU research lane for cardiac and CiPA work. Three reference compounds — dofetilide, verapamil, ranolazine — travel through a six-stage L1–L6 stack from chemistry to a router/reasoner so molecular inputs, ion-channel framing, and stage history stay together for the researcher. 768 CPU tests pass and 9 seed compounds run end-to-end as stubs; H100/L6 cardiac validation and blind PubMed scoring have not been run. No clinical, diagnostic, or regulatory result is presented.
+
+## Positioning
 
 | Field | Value |
 | --- | --- |
-| Architecture | FALSIFICATION_ENGINE_PIPELINE |
-| Primary Wedge | Cardiac evidence: dofetilide / verapamil / ranolazine plus held-out comparators |
-| Targets | KCNH2, SCN5A, KCNQ1, CACNA1C |
-| Execution | Local-first L2-L6 CPU scaffold; L1 REST stubs; Runpod/H100 work replaces stubs only after authority hardening |
-| Mechanics | universal layer envelopes, append-only audit log, KG, falsifier ledger, L6 router/backedge propagation, blind PubMed-reader gate |
-| Open Gate | WP0 authority hardening before authoritative Runpod cutover |
+| Section | life-sciences |
+| Product route | /life-sciences/Health/ |
+| Live public repository | https://github.com/Zer0pa/Bio-Molecular-Explorer |
+| Repo identity used here | Bio-Molecular-Explorer |
+| Website display identity | Health |
+| Verdict | STAGED |
+| Posture | work_in_progress_research |
+| Headline metric | CPU scaffold: 768 passing tests. Cardiac stub-state run: 9/9 seed + held-out compounds pass. Falsifier surface: 16 cardiac classes + 13 Pathway 1 R&D classes. |
+| Honest blocker | The sovereign authority metric is not met while PubMed-reader lift is synthetic or fixture-shaped, while the user-facing cardiac run can bypass L6 authority behavior, while packet assembly can read canned panels instead of validated L1-L5 evidence envelopes, while the cardiac path can write audit rows without populating the governing FalsifierLedger, or while runpod-precheck can pass invalid Runpod states. |
+| Mechanics asset from product page |  |
 
 ## Key Metrics
 
@@ -28,35 +36,18 @@ The repo currently exposes a CPU-first scaffold with contracts, audit trails, KG
 | CPU scaffold tests | 768 passing at last recorded verification | unit + integration + falsification + runpod-sim surface |
 | Cardiac stub-state run | 9 / 9 seed + held-out compounds pass in recorded scaffold run | not authority until real evidence and blind scoring pass |
 | Falsifier surface | 16 cardiac classes + 13 Pathway 1 R&D classes | registry + negative fixtures |
-| Minimum non-toy H100 completion | 60-120 H100 hours + 40-80 engineering hours | `docs/H100_COMPLETION_PLAN.md` |
+| Minimum non-toy H100 completion | 60-120 H100 hours + 40-80 engineering hours | docs/H100_COMPLETION_PLAN.md |
 
-> Source: `docs/H100_COMPLETION_PLAN.md`, `docs/RUNPOD_READINESS.md`, `docs/execution-report.md`, `PRD.md`, and the 2026-05-02 blocker review reflected below.
+## Proof Anchors
 
-## Repo Identity
-
-| Field | Value |
+| Path | State |
 | --- | --- |
-| Identifier | Bio-Molecular Explorer |
-| Repository | https://github.com/Zer0pa/Bio-Molecular-Explorer |
-| Portfolio | Bio-molecular research infrastructure |
-| Visibility | Public-ready research surface; internal authority status: scaffold, H100 gate pending |
-| Default Branch | main |
-| Authority Source | `PRD.md`; `docs/H100_COMPLETION_PLAN.md`; `docs/DECISIONS.md`; this README blocker register (no `.gpd/STATE.md`; phase state lives in these docs) |
-| License | SAL v7.1 — `LICENSE` and `NOTICE.md` present; canonical endpoint recorded in `NOTICE.md` |
-
-## Readiness
-
-| Field | Value |
-| --- | --- |
-| Evidence posture | Work-in-progress research scaffold; not a deployable medical product |
-| Current state | CPU-governed scaffold with runpod-sim cutover tests and explicit H100 completion plan |
-| Top acceptance gate | L6-governed packet export with blind scientific correctness, falsifier ledger, audit, and KG reconciliation |
-| H100 status | ready to begin completion work; not ready for authoritative Runpod cutover |
-| Next gate | WP0 authority hardening, then H100 real-artifact replacement and falsification wave |
-
-### Honest Blocker
-
-The current review findings control readiness. The sovereign authority metric is not met while PubMed-reader lift is synthetic or fixture-shaped, while the user-facing cardiac run can bypass L6 authority behavior, while packet assembly can read canned panels instead of validated L1-L5 evidence envelopes, while the cardiac path can write audit rows without populating the governing `FalsifierLedger`, or while `runpod-precheck` can pass invalid Runpod states. These must close before the repo can be called authoritative on H100.
+| PRD.md | AUTHORITY DESIGN |
+| docs/H100_COMPLETION_PLAN.md | H100 COMPLETION PLAN |
+| docs/RUNPOD_READINESS.md | RUNPOD SCAFFOLD STATUS |
+| docs/execution-report.md | EXECUTION HISTORY |
+| runpod.config.yaml | CUTOVER CONFIG |
+| src/zer0pa_biomolecular_explorer/ | IMPLEMENTATION SURFACE |
 
 ## What We Prove
 
@@ -66,7 +57,7 @@ The current review findings control readiness. The sovereign authority metric is
 - The workstream has an explicit H100 plan, time budget, agent topology, and decision mandate for completing the real pipeline instead of demoing a command path.
 - The public-facing posture preserves blockers and non-claims rather than converting scaffold progress into a medical or regulatory readiness narrative.
 
-## What We Don't Claim
+## What We Do Not Claim
 
 - No diagnosis, treatment, cure, prescribing, clinical deployment, regulatory compliance, or drug-safety certification.
 - No completed end-to-end evidence pipeline yet.
@@ -75,148 +66,160 @@ The current review findings control readiness. The sovereign authority metric is
 - No governing morphology evidence until real PTB-XL+/extractor-backed fiducial artifacts are source-manifested, audited, KG-linked, and falsified.
 - No Pathway 1 authority until the cardiac authority gate passes; Pathway 1 remains an R&D front-end surface.
 
-## Verification Status
+## Blockers / Failures
+
+> The sovereign authority metric is not met while PubMed-reader lift is synthetic or fixture-shaped, while the user-facing cardiac run can bypass L6 authority behavior, while packet assembly can read canned panels instead of validated L1-L5 evidence envelopes, while the cardiac path can write audit rows without populating the governing FalsifierLedger, or while runpod-precheck can pass invalid Runpod states.
+
+## Verification Surface
 
 | Code | Check | Verdict |
 | --- | --- | --- |
-| V_01 | Canonical live-lab README spine applied with `Pipeline Mechanics` as Zone 02 | PASS |
+| V_01 | Canonical live-lab README spine applied with Pipeline Mechanics as Zone 02 | PASS |
 | V_02 | Research/medical boundary preserved verbatim | PASS |
-| V_03 | GitHub visibility public; internal authority status: scaffold per blocker register | PASS |
+| V_03 | Visibility unchanged; repo remains INTERNAL | PASS |
 | V_04 | CPU scaffold verification recorded at 768 tests before this README-only alignment | PASS |
-| V_05 | Authority-path blocker remains the governing front-door gate | BLOCKED |
-| V_06 | Authoritative H100 cutover remains gated until completion evidence exists | BLOCKED |
+| V_05 | Authority-path blocker remains the governing front-door gate | FAIL |
+| V_06 | Authoritative H100 cutover remains gated until completion evidence exists | FAIL |
 
-## Proof Anchors
-
-| Path | State |
-| --- | --- |
-| `PRD.md` | AUTHORITY DESIGN |
-| `docs/H100_COMPLETION_PLAN.md` | H100 COMPLETION PLAN |
-| `docs/RUNPOD_READINESS.md` | RUNPOD SCAFFOLD STATUS |
-| `docs/execution-report.md` | EXECUTION HISTORY |
-| `runpod.config.yaml` | CUTOVER CONFIG |
-| `src/zer0pa_biomolecular_explorer/` | IMPLEMENTATION SURFACE |
-
-## Repo Shape
+## License
 
 | Field | Value |
 | --- | --- |
-| Proof Anchors | 6 display anchors |
-| Portfolio | Bio-molecular research infrastructure |
-| Authority Source | `PRD.md` plus current blocker register |
-| Python Package | `zer0pa-biomolecular-explorer` |
-| Pipeline Code | `src/zer0pa_biomolecular_explorer/` |
-| Test Surface | `tests/` |
-| Fixtures / Seeds | `fixtures/`; `kg/`; `schemas/` |
-| Support Sections | H100 Plan; Blocker Register; Agent Handoff; Repository Layout; Historical Notes; Provenance |
+| License | LicenseRef-Zer0pa-OWNER_DEFERRED |
+| Authority source | PRD.md |
 
-## H100 Plan
+## Upcoming Workstreams
 
-The H100 work stream is led by an Opus Max chief-engineer agent with Sonnet-level subagents at minimum, escalating to Opus-level subagents where cross-layer scientific or systems reasoning is required. The lead agent has authority to make engineering decisions that move the pipeline toward more performant, more dataful, and more powerful outcomes, provided the boundary, interface contracts, falsifier gates, audit/KG integrity, and GitHub handoff discipline are preserved.
-
-Budget on one H100 plus engineering effort:
-
-| Scope | GPU / engineering budget | Calendar wall clock | Meaning |
-| --- | ---: | ---: | --- |
-| Final authority hardening | 0-2 GPU hours | 4-8 engineering hours | Fix blockers below; mostly CPU/code work |
-| H100 environment bring-up | 1-3 GPU hours | 2-4 hours | Container, drivers, repo, secrets, artifact paths, smoke run |
-| Minimal governing cardiac cutover | 60-120 GPU hours + 40-80 engineering hours | 3-5 days continuous | Replace priority L1/L2/L5/reasoner stubs for seed + held-out wedge; rerun falsification |
-| Enterprise cardiac pass | 120-250 GPU hours + 80-160 engineering hours | 5-10 days continuous | Broader MD/FEP sampling, repeated seeds, artifact deltas, source/audit/KG reconciliation |
-| Full Pathway 1 plus cardiac authority | 180-400 GPU hours + 120-240 engineering hours | 10-21 days continuous | Add generation/screening/structure adapters after cardiac authority passes |
-| Exhaustive channel/compound sweep | 500+ GPU hours | Multi-week | Scale-out phase, not first cutover |
-
-Detailed plan: [`docs/H100_COMPLETION_PLAN.md`](docs/H100_COMPLETION_PLAN.md).
-
-## Blocker Register
-
-These are current authority blockers for the next engineering pass:
-
-1. PubMed-reader lift must become a blind scientific-correctness gate, not a hard-coded or packet-shape proxy.
-2. The user-facing cardiac CLI path must prove L6 governs packet generation and downstream promotion.
-3. Packet assembly must consume validated L1-L5 evidence envelopes, not canned fixture panels.
-4. The cardiac run must populate the governing `FalsifierLedger`, not only write audit rows.
-5. `runpod-precheck` must fail invalid real-cutover states, including endpoint, GPU SKU, backend, and quarantined Pathway 1 cases.
-6. Terminal L6 failures, unresolved `REROUTE`, late-layer FAIL state, orphan KG falsifiers, and `HAS_FALSIFIER` divergence must all block authority promotion.
-
-## Agent Handoff
-
-Read in this order when taking over the lane:
-
-1. `PRD.md` - governing product and architecture requirements.
-2. `docs/H100_COMPLETION_PLAN.md` - H100 budget, WP0-WP5, agent topology, and acceptance gates.
-3. `HANDOFF-TO-OVERNIGHT-EXECUTOR.md` and `OVERNIGHT-EXECUTOR-STARTUP-PROMPT.md` - execution role and startup behavior.
-4. `docs/RUNPOD_READINESS.md` and `docs/runpod-migration.md` - stub-swap and Runpod readiness surface.
-5. `docs/DECISIONS.md` and `docs/CONVENTIONS.md` - decision ledger and cross-layer conventions.
-6. `source-briefs/`, `briefing-pack/`, and `synthesis/` - inherited research context and cardiac wedge briefing.
-
-## Repository Layout
-
-| Path | Purpose |
+| Category | Summary |
 | --- | --- |
-| `PRD.md` | Medical orchestrator PRD for long-horizon execution |
-| `PATHWAY1_PRD.md` | Pathway 1 R&D front-end PRD |
-| `src/zer0pa_biomolecular_explorer/` | CPU-side contracts, layers, orchestration, audit, KG, falsifiers, packets, reasoner, runpod-sim |
-| `tests/` | Unit, integration, plug-swap, falsification, packet, KG, and Runpod-sim tests |
-| `fixtures/` | Compound, negative, morphology, PubMed-baseline, route, SBML, and Pathway 1 fixtures |
-| `kg/` | Cardiac and Pathway 1 KG seed files |
-| `schemas/` | JSON schemas for envelopes, fixtures, and reasoner tuples |
-| `docs/` | H100 plan, Runpod readiness, decisions, conventions, and execution report |
-| `packets/` | Historical generated packet artifacts; non-governing until aligned to current authority path |
-| `runtime/` | Cloud-lab dry-run defaults with interlocks on |
+| Active Engineering | WP0 authority hardening: close the five blocker-register items before authoritative Runpod/H100 cutover. PubMed-reader must become a blind scientific-correctness gate. |
+| Active Engineering | H100 minimal governing cardiac cutover: 60-120 GPU hours + 40-80 engineering hours to replace priority L1/L2/L5/reasoner stubs for seed + held-out wedge and rerun falsification. |
+| Research-Deferred — Investigation Underway | Pathway 1 R&D authority: front-end stubs remain R&D surface until cardiac authority gate passes. Pathway 1 authority requires cardiac pass first. |
+| Operations / External Dependency | H100 environment bring-up on Runpod: container, drivers, repo, secrets, artifact paths, smoke run — estimated 1-3 GPU hours after authority hardening completes. |
 
-## Historical Notes
+## Related Repos
 
-The previous implementation record reported 768 passing tests, a runpod-sim cutover surface, L1-L6 CPU contracts, Pathway 1 R&D stubs, cardiac packet generation, KG checks, and falsification-wave coverage. Treat those as scaffold evidence, not as final authority. The 2026-05-02 blocker register above controls current readiness.
+No related repos are declared on the product page frontmatter.
 
-This repository was previously named `Zer0pa/Health` (historical). Renamed to `Zer0pa/Bio-Molecular-Explorer` on 2026-05-03 as a clean pre-public rename. No compatibility aliases remain for `zer0pa-health` or `zer0pa_health`.
+<details>
+<summary>Full Visible Product-Page Bento Translation</summary>
 
-## Provenance
+This section preserves the product page cells as Markdown text blocks. It intentionally omits shared site navigation, footer chrome, CSS, and scripts.
 
-- Initial commit: 2026-04-29.
-- Front-door alignment: 2026-05-02, using the orchestration-state lane-agent guidance dated 2026-05-02.
-- Rename to Bio-Molecular Explorer: 2026-05-03.
-- Upstream cardiac wedge context: Brain Phase 8 / Rosalind Bioelectric Translational Engine briefing pack.
-- Medical orchestrator: produced `PRD.md`.
-- Overnight executor: built the CPU scaffold, tests, Runpod-sim adapters, audit/KG/falsifier surface, and H100 completion artifacts.
+### Bento Cell 1
 
-## What's Next
+> 00 · BME · INSILICO BIO-MOLECULAR LANELIVE LANE · 144000Z Computational cardiac and molecular research lane. Bio-Molecular-Explorer · PyPI zer0pa-biomolecular-explorer v0.1.0 · github.com/Zer0pa/Bio-Molecular-Explorer A CPU research lane for cardiac and CiPA work. Three reference compounds — dofetilide, verapamil, ranolazine — travel through a six-stage L1–L6 stack from chemistry to a router/reasoner so molecular inputs, ion-channel framing, and stage history stay together for the researcher. 768 CPU tests pass and 9 seed compounds run end-to-end as stubs; H100/L6 cardiac validation and blind PubMed scoring have not been run. No clinical, diagnostic, or regulatory result is presented.
 
-The scaffold is complete and renamed. The next gate is the governing cardiac authority path — replacing CPU-side stubs with real GPU evidence, tying every artifact to the falsifier/audit/KG chain, and running the full falsification wave.
+### Bento Cell 2
 
-### Immediate: WP0 — Authority Hardening (CPU, no H100 required)
+> 01 · THE GAPCONTEXT DRIFTS “Cardiac/CiPA research needs molecular inputs, ion-channel context, and result history in one place.”
 
-Six blockers must close before H100 time is spent. Wall clock: 4–8 engineering hours. Zero H100 cost.
+### Bento Cell 3
 
-1. L6 terminal FAIL/REROUTE must block packet export — currently passes with unresolved FAIL state.
-2. `runpod-precheck` must return nonzero for invalid real-cutover states (missing GPU SKU, null endpoints, quarantined Pathway 1 claims).
-3. Audit / falsifier ledger / KG reconciliation must fail on orphan falsifier nodes and missing `HAS_FALSIFIER` edges.
-4. Morphology stubs must be source-manifested before entering governing evidence.
-5. PubMed-reader scoring must be blind scientific correctness, not packet-shape completeness.
-6. `scripts/generate_cardiac_packets.py` must use the governing assembly path or be marked non-governing.
+> 02 · MARKETSUSER FIT Research infra teamscandidate CiPA methods QAreview Cardiac in-silico R&Dresearch BME cardiac research lanebest fit H100 cardiac evidence workpending Best fit: computational cardiac-safety researchers running CiPA-style methods; not a clinical, diagnostic, regulatory, or drug-safety product.
 
-### H100 Provisioning: 120-Hour Budget
+### Bento Cell 4
 
-Provision one H100 SXM 80 GB pod on RunPod after WP0. RunPod is hourly — stop between sessions, do not leave idle.
+> 03 · VALUE L1–L6BME A six-stage CPU research stack · chemistry through router/reasoner, bounded to research context, not a clinical system.
 
-| Phase | H100 hours | Outcome |
-| --- | ---: | --- |
-| WP1 — environment bring-up | 1–3 h | Repo cloned on H100, tests green, artifact root configured |
-| WP2 — real L1 cardiac evidence | 20–50 h | Structure/docking + OpenMM for KCNH2/SCN5A/KCNQ1/CACNA1C seed + held-out wedge |
-| WP3 — real morphology evidence | 0–6 h | PTB-XL+ extractor-backed fiducials replace locked morphology stubs |
-| WP4 — L2/L5/reasoner replacement | 4–14 h | DeepXDE dissolution, PKPD/QSP stubs, TxGemma 27B (after license check) |
-| WP5 — full governing rerun | 8–24 h | L6-governed cardiac pass, falsification wave, cutover report |
-| **Minimum governing budget** | **60–120 h** | First real authority path: seed + held-out wedge fully governed |
+### Bento Cell 5
 
-Budget 120 hours to absorb debugging. 60 hours is the floor if everything goes right.
+> 04 · INSIGHT 768 CPU tests pass · H100 validation remains pending.
 
-### Pathway 1
+### Bento Cell 6
 
-Non-governing until the cardiac authority gate passes. R&D front-end stubs remain in place.
+> 05.0 · CURRENT TECHFRAGMENTED CARDIAC EVIDENCE Cardiac-safety research today lives across molecular modeling tools, hERG and CiPA assays, literature notes, and lab spreadsheets. Each system can be strong, but the inputs, intermediate context, and stage history travel separately and meet only inside a researcher's head.
 
-### HuggingFace Dataset Status
+### Bento Cell 7
 
-Three private HF datasets exist under legacy names (`Architect-Prime/zer0pa-health-cardiac-packets`, `Architect-Prime/zer0pa-health-pathway1-packets`, `Architect-Prime/zer0pa-health-cardiac-v0`). HTTP 401 confirmed — private, accessible under authenticated access. These names are retained pending a separate dataset migration decision; no migration is needed for the scaffold to operate. Code references in `runs/cardiac_run.py` and `runs/pathway1_run.py` point to these IDs.
+> 05.1 · OUR TECHL1–L6 RESEARCH ROUTE A CPU-side six-stage L1–L6 route — chemistry, dissolution, target binding (KCNH2, SCN5A, KCNQ1, CACNA1C under CiPA framing), cellular cardiac, CiPA morphology, router/reasoner — keeps molecular records, ion-channel context, and stage state together for the researcher. 768/768 CPU tests pass and the 9-compound CiPA seed wedge runs end-to-end as stubs; H100/L6 cardiac validation is still ahead.
 
-### Front Door Status
+### Bento Cell 8
 
-Repository is aligned to the Zer0pa Lab Front Door canonical spine as of 2026-05-03. Visibility: public research repository; internal authority status: scaffold, H100 gate pending. Package live on PyPI as `zer0pa-biomolecular-explorer` v0.1.0. This repo becomes a candidate for the Zer0pa website sync cycle when the cardiac authority gate clears and the H100 governing pass is verified.
+> 05.2 · BENCHMARKSCPU · PRE-H100 CPU tests768pass Seed run9/9stub-state compounds LayersL1–L6research route PyPIv0.1.0connected; stale text CPU tests768/768 WP0 H100pending Blind PubMedpending Open work: CPU stub-state PASS · H100/L6 validation and blind PubMed scientific-correctness scoring NOT RUN.
+
+### Bento Cell 9
+
+> 06 · MEASUREMENTL6 VALIDATION PATH Molecular completeness, ion-channel coverage, and blind test scoring.
+
+### Bento Cell 10
+
+> 06.1 · BOUNDED VALIDATION · CARDIAC REVIEW PATH CPU L1–L6768/768 PASS WP0 H100 cardiacplanned run Blind PubMed scoringpending Clinical / regulatoryout-of-scope 2026-05-08 CPU L1–L6 stub state with the dofetilide / verapamil / ranolazine seed wedge. WP0 H100/L6 cardiac validation and blind PubMed scoring are NOT RUN; clinical and regulatory work stays out of scope.
+
+### Bento Cell 11
+
+> 07 · KEY METRICSBIO-MOLECULAR EXPLORER CPU RUN 2026-05-08
+
+### Bento Cell 12
+
+> 07.1 · CPU TEST SURFACE 768/768 Tests passing · unit, integration, and runpod-sim layers
+
+### Bento Cell 13
+
+> 07.2 · CARDIAC SEED RUN 9/9 CiPA wedge · stub-state seed run, not validation
+
+### Bento Cell 14
+
+> 07.3 · RESEARCH LAYERS 6/L1–L6 Research stack · chemistry through router/reasoner
+
+### Bento Cell 15
+
+> 07.4 · PYPI RELEASE v0.1.0 Connected · long description still stale on package index
+
+### Bento Cell 16
+
+> 07.5 · CARDIAC METRIC nullpending No H100/L6 cardiac metric exists yet
+
+### Bento Cell 17
+
+> 08 · DETERMINISMCPU L1–L6 The current CPU run re-derives from frozen inputs through L1–L6.
+
+### Bento Cell 18
+
+> 08.1 · WHAT DETERMINISTIC MEANSPER-LAYER, PER-COMPOUND HASH Seed compounds traverse chemistry → dissolution → target binding → cellular cardiac → CiPA morphology → router/reasoner. In the CPU run, envelope hashes repeat from frozen inputs; the 9 seed compounds traverse all six layers end-to-end as stubs and produce the same SHAs on every re-run. Replay does not promote any cardiac-safety claim — the CPU stub state remains stub state until H100/L6 work runs and blind PubMed scoring is applied under a separate validation contract.
+
+### Bento Cell 19
+
+> 08.2 · THE FIDELITY GAP Honest Blocker · WP0 H100 work has not run. 60–120 H100 hours plus blind PubMed scientific-correctness scoring are still required. The 9-compound seed run is CPU evidence, not validation. PyPI v0.1.0 is connected but its long description is stale. No clinical, regulatory, diagnostic, or drug-safety result is presented.
+
+### Bento Cell 20
+
+> 09 FIVE PATHS FROM ONE CARDIAC SCAFFOLD.
+
+### Bento Cell 21
+
+> 09.1 · THIS REPO'S AMBITION The ambition is a cardiac-safety research scaffold that keeps molecular inputs, ion-channel framing, assay context, and stage history bound together for the researcher before any interpretation. A CiPA methods lead should be able to open one object and see the shape of the evidence, not reconstruct it from scattered files.
+
+### Bento Cell 22
+
+> 09.2 · WHAT WORKS NOW Working now: the cardiac wedge, ion-channel framing, L1–L6 CPU stack, and a stub-state CiPA seed run.
+
+### Bento Cell 23
+
+> 09.3 · WHAT'S STILL OPEN Still open: H100/L6 cardiac validation, blind PubMed scoring, package release refresh, and the regulatory boundary.
+
+### Bento Cell 24
+
+> 09.4 · METHOD REVIEW · NEAR-TERM (12–24 MO) Cardiac methods reviewers see fuller context A CiPA methods reviewer at a pharma or contract research organization can open one research object that already binds compound, ion-channel target, and stage history. The Friday morning of method review starts from aligned context, not a folder of disconnected attachments.
+
+### Bento Cell 25
+
+> 09.5 · NEGATIVE RESULTS · NEAR-TERM (12–24 MO) Failed cardiac runs stay informative When a non-passing cardiac run keeps its compound, channel framing, and stage record, a researcher can compare it against a passing run side by side. A weak result becomes a teaching case for the lab, not a quiet deletion at the end of the quarter.
+
+### Bento Cell 26
+
+> 09.6 · PROCUREMENT · MID-TERM (24–48 MO) Cardiac-safety buyers compare evidence shape A pharma procurement lead evaluating an external cardiac-safety vendor can ask for evidence in this packeted shape. Vendor proposals stop being narrative slides and start being inspectable objects, which changes how budgets get approved before a clinical decision is in play.
+
+### Bento Cell 27
+
+> 09.7 · CONTRACT RESEARCH · MID-TERM (24–48 MO) CROs intake CiPA work as packets A contract research organization running CiPA-style assays can accept upstream computational work as structured packets rather than email threads. Intake becomes a checklist against declared stage status, which shortens the negotiation between the in-silico team and the wet-lab cardiologists.
+
+### Bento Cell 28
+
+> 09.8 · PRECLINICAL CUSTODY · PARADIGM (48 MO+) Preclinical cardiac review keeps custody If cardiac-safety inputs, ion-channel framing, and stage history remain bound together across years and team changes, preclinical review begins from a retained evidence object instead of a reconstructed story. The cardiac record outlives the people who first ran it.
+
+</details>
+
+---
+
+Source mapping: product route `/life-sciences/Health/` -> live public repo `Zer0pa/Bio-Molecular-Explorer`. README generated from product-page authority plus retained install/dev commands only.

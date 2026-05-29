@@ -40,7 +40,7 @@ Install success only proves package acquisition/import. Product scope, stale PyP
 <table width="100%">
 <tr>
 <td width="100%" valign="top">
-<div><span><b>00 · BME</b> · INSILICO BIO-MOLECULAR LANE</span> <span>LIVE LANE · 144000Z</span></div>
+<div><span><b>00 · BME</b> · INSILICO BIO-MOLECULAR LANE</span> <span>RESEARCH-READY · H100 VALIDATION OPEN</span></div>
       <h1>Computational cardiac and molecular <span>research lane.</span></h1>
       <p>Bio-Molecular-Explorer &middot; PyPI <code>zer0pa-biomolecular-explorer</code> v0.1.0 &middot; github.com/Zer0pa/Bio-Molecular-Explorer</p>
       <p>A CPU research lane for cardiac and CiPA work. Three reference compounds &mdash; <em>dofetilide, verapamil, ranolazine</em> &mdash; travel through a six-stage L1&ndash;L6 stack from chemistry to a router/reasoner so molecular inputs, ion-channel framing, and stage history stay together for the researcher. <strong>768 CPU tests pass and 9 seed compounds run end-to-end as stubs; H100/L6 cardiac validation and blind PubMed scoring have not been run.</strong> No clinical, diagnostic, or regulatory result is presented.</p>

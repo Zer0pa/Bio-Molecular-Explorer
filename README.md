@@ -1,9 +1,6 @@
 # Bio-Molecular-Explorer
 
-## Install / Developer Commands
-
-<!-- INSTALL-DX:START -->
-#### Package Install
+## Package Install
 
 Installable package: `python3.11 -m pip install zer0pa-biomolecular-explorer`.
 Current release: `0.1.0` on [PyPI](https://pypi.org/project/zer0pa-biomolecular-explorer/).
@@ -13,29 +10,9 @@ Source: [Zer0pa/Bio-Molecular-Explorer](https://github.com/Zer0pa/Bio-Molecular-
 python3.11 -m pip install zer0pa-biomolecular-explorer
 ```
 
-Import smoke:
+For full install, smoke, source, and developer commands, [click here](#install-developer-commands-detailed).
 
-```bash
-python3.11 - <<'PY'
-import importlib.metadata as md
-import zer0pa_biomolecular_explorer
-
-print("zer0pa-biomolecular-explorer", md.version("zer0pa-biomolecular-explorer"))
-PY
-```
-
-
-CLI smoke:
-
-```bash
-zer0pa-biomolecular-explorer --help
-zer0pa-biomolecular-l1-stub --help
-```
-
-Install success only proves package acquisition/import. Product scope, stale PyPI state, platform limits, and blockers remain in the front-door sections below.
-- PyPI copy is stale or pending refresh; install success is not product readiness.
-<!-- INSTALL-DX:END -->
-
+---
 
 <table width="100%">
 <tr>
@@ -307,3 +284,43 @@ Install success only proves package acquisition/import. Product scope, stale PyP
 </td>
 </tr>
 </table>
+
+---
+
+<a id="install-developer-commands-detailed"></a>
+
+## Install / Developer Commands Detailed
+
+<!-- INSTALL-DX:START -->
+#### Package Install
+
+Installable package: `python3.11 -m pip install zer0pa-biomolecular-explorer`.
+Current release: `0.1.0` on [PyPI](https://pypi.org/project/zer0pa-biomolecular-explorer/).
+Source: [Zer0pa/Bio-Molecular-Explorer](https://github.com/Zer0pa/Bio-Molecular-Explorer/).
+
+```bash
+python3.11 -m pip install zer0pa-biomolecular-explorer
+```
+
+Import smoke:
+
+```bash
+python3.11 - <<'PY'
+import importlib.metadata as md
+import zer0pa_biomolecular_explorer
+
+print("zer0pa-biomolecular-explorer", md.version("zer0pa-biomolecular-explorer"))
+PY
+```
+
+
+CLI smoke:
+
+```bash
+zer0pa-biomolecular-explorer --help
+zer0pa-biomolecular-l1-stub --help
+```
+
+Install success only proves package acquisition/import. Product scope, stale PyPI state, platform limits, and blockers remain in the front-door sections below.
+- PyPI copy is stale or pending refresh; install success is not product readiness.
+<!-- INSTALL-DX:END -->
